@@ -8,8 +8,6 @@
 <ul>
 <li> collaborated with <a href="https://github.com/nathancarter">Nathan Carter</a> (<a href="https://github.com/gfriedman77/ai-proof-grading">repo</a>)</li>
 
-
-
 ### Machine Learning  
 <ul>
   <li>project: AI Nutrition Grader (<a href="https://github.com/gfriedman77/ai-nutrition-grader/">repo</a>)</li>      
@@ -42,7 +40,8 @@ To learn more about my experience in the MSBA program, see: [Business Because fe
 **Career**  
 Prior to two years of full-time study at Bentley (including data science research and an analytics internship), I taught middle school math for a decade. 
 
-## Interests   
+## Interests 
+
 **Functions**  
   - business intelligence and data visualization
   - data analytics
@@ -50,7 +49,6 @@ Prior to two years of full-time study at Bentley (including data science researc
   - statistics
   - machine learning
 
-    
 **Industries**  
   - higher education
   - healthcare / pharmaceuticals
