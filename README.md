@@ -7,20 +7,21 @@
 ### Research  
 <ul>
 <li> collaborated with <a href="https://github.com/nathancarter">Nathan Carter</a> (<a href="https://github.com/gfriedman77/ai-proof-grading">repo</a>)</li>
+</ul> 
 
 ### Machine Learning  
 <ul>
   <li>project: AI Nutrition Grader (<a href="https://github.com/gfriedman77/ai-nutrition-grader/">repo</a>)</li>      
   <li> group project (<a href="https://github.com/gfriedman77/ai-nutrition-grader/tree/main/pitch">pitch</a>, <a href="https://github.com/gfriedman77/ai-nutrition-grader/blob/main/pitch/Nutritrack%20Business%20Plan.pdf">plan</a>)
   <li> independent work (extension project)(<a href="https://github.com/gfriedman77/ai-nutrition-grader/blob/main/repo/testing/CNN%20Transfer%20Learning.ipynb">code</a>)
-</ul>
+</ul> 
 
 ### Time Series  
 <ul>
 <li>project: Canada’s Labor Market (<a href="https://github.com/gfriedman77/ts-canadian-labor-market">repo</a>)</li>   
 <li> group project (<a href="https://github.com/gfriedman77/ts-canadian-labor-market/blob/main/Final%20Presentation.pdf">slides</a>, <a href="https://github.com/gfriedman77/ts-canadian-labor-market/blob/main/Final%20Paper.pdf">paper</a>)
 <li> independent work (contribution)(<a href="https://github.com/gfriedman77/ts-canadian-labor-market/tree/main/R%20Markdown">code</a>)
-</ul>
+</ul> 
 
 ## Tech Skills:    
 
@@ -47,14 +48,14 @@ Prior to two years of full-time study at Bentley (including data science researc
   - data analytics
   - data science
   - statistics
-  - machine learning
+  - machine learning 
 
 **Industries**  
   - higher education
   - healthcare / pharmaceuticals
   - insurance / finance
   - tech
-  - marketing 
+  - marketing  
 
 I've attended **conferences** in the New England area for data science, statistics, and rare diseases.  
 I really enjoy getting to know new people working in the data and analytics space. 
